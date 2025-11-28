@@ -1,0 +1,176 @@
+/* ======== BACKGROUND WARNA TOSCA GRADASI ======== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #8fe0d4, #6ec1b8);
+}
+
+
+/* ======== HEADER / NAVBAR ======== */
+header {
+    text-align: center;
+    padding: 25px 0;
+    background: linear-gradient(90deg, #9fe7da, #6dc3b8);
+    color: #0a3b34;
+    border-bottom: 4px solid #58a69c;
+}
+
+nav a {
+    margin: 0 18px;
+    text-decoration: none;
+    color: #0e4a42;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #083d36;
+}
+
+
+/* ======== LAYOUT HOME (3 KOLOM) ======== */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 20px;
+    padding: 30px;
+}
+
+
+/* ======== CARD / BOX TRANSPARAN ======== */
+.box,
+.menu-card,
+.checkout-box,
+.cart-box {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(3px);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+.gambar-tengah {
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+
+/* =====================================================
+   STYLE KHUSUS HALAMAN MENU (GRID CARD 3 KOLOM)
+   =====================================================*/
+.menu-section {
+    padding: 30px;
+}
+
+.menu-title {
+    text-align: center;
+    color: #0c4038;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    text-align: center;
+    transition: 0.25s;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.menu-card h3 {
+    margin: 5px 0;
+    color: #0b3b33;
+    font-size: 19px;
+}
+
+.harga {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+/* ======== TOMBOL UMUM ======== */
+.btn-tambah,
+.btn-hapus,
+.btn-checkout {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #48a79d;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.btn-tambah:hover,
+.btn-checkout:hover {
+    background: #3d9188;
+}
+
+.btn-hapus {
+    background: #d76b6b;
+}
+
+.btn-hapus:hover {
+    background: #c35f5f;
+}
+
+
+/* =====================================================
+   STYLE KERANJANG
+   =====================================================*/
+
+.cart-box ul li {
+    margin-bottom: 12px;
+    font-size: 17px;
+    color: #083c33;
+    font-weight: 500;
+}
+
+.cart-empty {
+    text-align: center;
+    font-size: 18px;
+    color: #083c33;
+}
+
+
+/* =====================================================
+   STYLE CHECKOUT
+   =====================================================*/
+
+.checkout-box h3 {
+    margin-top: 15px;
+    color: #083c33;
+    font-size: 22px;
+}
+
+
+/* ======== FOOTER ======== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(90deg, #9fe7da, #6dc3b8);
+    color: #0c4038;
+    margin-top: 20px;
+    border-top: 4px solid #58a69c;
+}
